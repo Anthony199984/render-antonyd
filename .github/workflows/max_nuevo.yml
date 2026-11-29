@@ -54,7 +54,7 @@ jobs:
         run: |
           mkdir -p salida/${{ matrix.id }}; exec > >(tee -a salida/${{ matrix.id }}/log_${{ matrix.id }}.txt) 2>&1
           echo "huella de la clave: $(printf '%s' "$CLAVE" | sha256sum | cut -c1-12)"
-          pip install -q -r herramientas/req_mn.txt &
+          pip install -q -r herramientas/req_mn.txt & PIP=$!
           cat zipmn/mn.enc.* > /tmp/mn.enc && rm -rf zipmn/mn.enc.*
           python3 -c "import json;print(json.load(open('trabajos/MN.json'))['sha']+'  /tmp/mn.enc')" | sha256sum -c
           test -n "$CLAVE" || { echo "FALTA el secreto CLAVE_PROYECTO en el repo"; exit 1; }
@@ -62,7 +62,7 @@ jobs:
           rm -f /tmp/clave /tmp/mn.enc
           sudo mkdir -p /home/claude && sudo chown "$(id -u):$(id -g)" /home/claude
           unzip -q -n /tmp/mn.zip -d /home/claude && rm -f /tmp/mn.zip
-          wait
+          wait $PIP   # solo pip: un wait sin número también espera al tee del log y se queda trabado
           echo "preparada en $(( $(date +%s) - T0 )) s"; nproc; free -g
       - name: Renderizar ${{ matrix.id }}
         env:
