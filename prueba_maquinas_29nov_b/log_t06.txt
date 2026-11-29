@@ -1,0 +1,4 @@
+[   18.3s] escena lista: 221 cuadros a 30.0003 fps
+[   19.6s] cuadro 66 (1/11) 1.3 s
+[   26.4s] cuadro 76 (11/11) 0.7 s
+[   26.5s] LISTO t06: cuadros 66-76 en 27 s

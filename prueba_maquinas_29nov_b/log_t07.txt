@@ -1,0 +1,4 @@
+[   22.0s] escena lista: 221 cuadros a 30.0003 fps
+[   24.0s] cuadro 77 (1/11) 2.0 s
+[   33.5s] cuadro 87 (11/11) 1.0 s
+[   33.6s] LISTO t07: cuadros 77-87 en 34 s

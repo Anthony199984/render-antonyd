@@ -1,0 +1,4 @@
+[   14.9s] escena lista: 221 cuadros a 30.0003 fps
+[   16.2s] cuadro 88 (1/11) 1.4 s
+[   23.2s] cuadro 98 (11/11) 0.7 s
+[   23.4s] LISTO t08: cuadros 88-98 en 23 s

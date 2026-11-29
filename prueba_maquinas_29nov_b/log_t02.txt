@@ -1,0 +1,4 @@
+[   14.6s] escena lista: 221 cuadros a 30.0003 fps
+[   15.8s] cuadro 22 (1/11) 1.1 s
+[   21.6s] cuadro 32 (11/11) 0.6 s
+[   21.7s] LISTO t02: cuadros 22-32 en 22 s

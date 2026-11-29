@@ -1,0 +1,4 @@
+[   21.6s] escena lista: 221 cuadros a 30.0003 fps
+[   23.5s] cuadro 33 (1/11) 1.8 s
+[   32.7s] cuadro 43 (11/11) 0.9 s
+[   32.8s] LISTO t03: cuadros 33-43 en 33 s

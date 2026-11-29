@@ -1,0 +1,4 @@
+[   21.1s] escena lista: 221 cuadros a 30.0003 fps
+[   22.8s] cuadro 99 (1/11) 1.7 s
+[   31.9s] cuadro 109 (11/11) 0.9 s
+[   32.1s] LISTO t09: cuadros 99-109 en 32 s

@@ -1,0 +1,4 @@
+[   15.6s] escena lista: 221 cuadros a 30.0003 fps
+[   17.2s] cuadro 110 (1/11) 1.4 s
+[   24.4s] cuadro 120 (11/11) 0.7 s
+[   24.6s] LISTO t10: cuadros 110-120 en 25 s
