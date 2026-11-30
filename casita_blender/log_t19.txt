@@ -1,0 +1,9 @@
+[  124.1s] escena lista: 1184 cuadros a 30 fps
+[  192.8s] cuadro 1124 (1/60) 68.6 s
+[  442.0s] cuadro 1134 (11/60) 25.0 s
+[  692.4s] cuadro 1144 (21/60) 25.1 s
+[  944.1s] cuadro 1154 (31/60) 25.5 s
+[ 1199.3s] cuadro 1164 (41/60) 26.1 s
+[ 1458.8s] cuadro 1174 (51/60) 26.0 s
+[ 1692.9s] cuadro 1183 (60/60) 26.0 s
+[ 1694.9s] LISTO t19: cuadros 1124-1183 en 1695 s
