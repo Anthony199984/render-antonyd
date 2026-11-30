@@ -21,12 +21,13 @@ jobs:
       trozos: ${{ steps.p.outputs.trozos }}
       nombre: ${{ steps.p.outputs.nombre }}
       modo: ${{ steps.p.outputs.modo }}
+      previo: ${{ steps.p.outputs.previo }}
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: trabajos }
       - id: p
         run: |
-          python3 -c "import json;d=json.load(open('trabajos/MN.json'));print('trozos='+json.dumps([t['id'] for t in d['trozos']]));print('nombre='+d['nombre']);print('modo='+d.get('modo','render'))" >> "$GITHUB_OUTPUT"
+          python3 -c "import json;d=json.load(open('trabajos/MN.json'));print('trozos='+json.dumps([t['id'] for t in d['trozos']]));print('nombre='+d['nombre']);print('modo='+d.get('modo','render'));print('previo='+str(d.get('previo','')))" >> "$GITHUB_OUTPUT"
 
   trozo:
     needs: plan
@@ -82,6 +83,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: "herramientas\ntrabajos" }
+      - uses: actions/download-artifact@v4
+        if: needs.plan.outputs.previo != ''
+        with: { path: salida, pattern: "trozo-*", run-id: "${{ needs.plan.outputs.previo }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         with: { path: salida, pattern: "trozo-*" }
       - name: Unir el video (o juntar la medición)

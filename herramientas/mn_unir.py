@@ -4,7 +4,7 @@ import sys, os, json, glob, subprocess, imageio_ffmpeg
 plan = json.load(open(sys.argv[1])); SAL, RES = sys.argv[2], sys.argv[3]; os.makedirs(RES, exist_ok=True)
 ff = imageio_ffmpeg.get_ffmpeg_exe(); inf = [f"# {plan['nombre']}", '']
 faltan = []; lista = open('/tmp/lista.txt', 'w')
-for t in plan['trozos']:
+for t in plan.get('trozos_unir', plan['trozos']):
     v = glob.glob(f"{SAL}/trozo-{t['id']}/trozo_{t['id']}.mp4") or glob.glob(f"{SAL}/*/trozo_{t['id']}.mp4")
     h = glob.glob(f"{SAL}/*/hecho_{t['id']}.json")
     if not v or not h: faltan.append(t['id']); continue
@@ -17,7 +17,7 @@ subprocess.run([ff, '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-
 r = subprocess.run([ff, '-i', out, '-map', '0:v:0', '-c', 'copy', '-f', 'null', '-'], capture_output=True, text=True).stderr
 import re
 nf = int(re.findall(r'frame=\s*(\d+)', r)[-1]) if re.findall(r'frame=\s*(\d+)', r) else -1
-total = sum(t['k1'] - t['k0'] for t in plan['trozos'])                 # vale también para tramos sueltos (rehacer solo partes)
+total = sum(t['k1'] - t['k0'] for t in plan.get('trozos_unir', plan['trozos']))                 # vale también para tramos sueltos (rehacer solo partes)
 inf.append(f"\nVIDEO: {nf} cuadros (deben ser {total}) · {plan['ancho']}x{plan['alto']} · {os.path.getsize(out) / 1e6:.1f} MB")
 open(f'{RES}/INFORME.md', 'w').write('\n'.join(inf) + '\n'); print('\n'.join(inf))
 sys.exit(0 if nf == total else 1)
