@@ -1,0 +1,9 @@
+[   93.6s] escena lista: 1184 cuadros a 30 fps
+[  170.4s] cuadro 1065 (1/59) 76.8 s
+[  619.1s] cuadro 1075 (11/59) 45.5 s
+[  809.9s] cuadro 1085 (21/59) 19.1 s
+[ 1000.3s] cuadro 1095 (31/59) 19.3 s
+[ 1193.8s] cuadro 1105 (41/59) 19.2 s
+[ 1388.5s] cuadro 1115 (51/59) 20.0 s
+[ 1544.7s] cuadro 1123 (59/59) 19.3 s
+[ 1546.3s] LISTO t18: cuadros 1065-1123 en 1546 s

@@ -1,0 +1,9 @@
+[  108.7s] escena lista: 1184 cuadros a 30 fps
+[  166.8s] cuadro 769 (1/59) 58.0 s
+[  493.7s] cuadro 779 (11/59) 40.2 s
+[  889.7s] cuadro 789 (21/59) 39.0 s
+[ 1254.6s] cuadro 799 (31/59) 32.4 s
+[ 1558.3s] cuadro 809 (41/59) 30.4 s
+[ 1864.6s] cuadro 819 (51/59) 29.6 s
+[ 2141.2s] cuadro 827 (59/59) 42.1 s
+[ 2143.0s] LISTO t13: cuadros 769-827 en 2143 s

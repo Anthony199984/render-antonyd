@@ -1,0 +1,9 @@
+[   97.5s] escena lista: 1184 cuadros a 30 fps
+[  164.7s] cuadro 59 (1/59) 67.3 s
+[  545.9s] cuadro 69 (11/59) 38.5 s
+[  927.4s] cuadro 79 (21/59) 38.4 s
+[ 1307.5s] cuadro 89 (31/59) 38.0 s
+[ 1687.7s] cuadro 99 (41/59) 38.1 s
+[ 2068.1s] cuadro 109 (51/59) 38.1 s
+[ 2348.0s] cuadro 117 (59/59) 33.5 s
+[ 2350.3s] LISTO t01: cuadros 59-117 en 2350 s

@@ -1,0 +1,9 @@
+[  123.6s] escena lista: 1184 cuadros a 30 fps
+[  214.7s] cuadro 710 (1/59) 91.0 s
+[  866.7s] cuadro 720 (11/59) 66.9 s
+[ 1529.8s] cuadro 730 (21/59) 66.5 s
+[ 2039.5s] cuadro 740 (31/59) 38.7 s
+[ 2434.2s] cuadro 750 (41/59) 39.6 s
+[ 2846.9s] cuadro 760 (51/59) 41.1 s
+[ 3184.1s] cuadro 768 (59/59) 43.0 s
+[ 3186.3s] LISTO t12: cuadros 710-768 en 3186 s

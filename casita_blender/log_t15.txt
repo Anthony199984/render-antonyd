@@ -1,0 +1,9 @@
+[  116.0s] escena lista: 1184 cuadros a 30 fps
+[  223.0s] cuadro 887 (1/60) 106.9 s
+[  855.6s] cuadro 897 (11/60) 63.7 s
+[ 1478.3s] cuadro 907 (21/60) 59.6 s
+[ 2080.9s] cuadro 917 (31/60) 62.5 s
+[ 2388.6s] cuadro 927 (41/60) 22.6 s
+[ 2876.8s] cuadro 937 (51/60) 56.5 s
+[ 3363.8s] cuadro 946 (60/60) 52.2 s
+[ 3366.3s] LISTO t15: cuadros 887-946 en 3366 s
