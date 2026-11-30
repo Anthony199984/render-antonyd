@@ -1,15 +1,15 @@
-[   56.3s] escena lista: 2367 cuadros a 60 fps
-[   60.0s] cuadro 0 (1/118) 3.6 s
-[   84.8s] cuadro 10 (11/118) 2.4 s
-[  109.6s] cuadro 20 (21/118) 2.5 s
-[  134.1s] cuadro 30 (31/118) 2.5 s
-[  158.4s] cuadro 40 (41/118) 2.4 s
-[  182.4s] cuadro 50 (51/118) 2.4 s
-[  204.2s] cuadro 60 (61/118) 2.1 s
-[  224.7s] cuadro 70 (71/118) 2.1 s
-[  245.5s] cuadro 80 (81/118) 2.1 s
-[  265.9s] cuadro 90 (91/118) 2.0 s
-[  287.1s] cuadro 100 (101/118) 2.2 s
-[  312.4s] cuadro 110 (111/118) 2.7 s
-[  330.3s] cuadro 117 (118/118) 2.5 s
-[  332.6s] LISTO t00: cuadros 0-117 en 333 s
+[   59.9s] escena lista: 2367 cuadros a 60 fps
+[   63.7s] cuadro 0 (1/118) 3.7 s
+[   89.4s] cuadro 10 (11/118) 2.5 s
+[  114.7s] cuadro 20 (21/118) 2.6 s
+[  139.7s] cuadro 30 (31/118) 2.5 s
+[  164.6s] cuadro 40 (41/118) 2.5 s
+[  189.7s] cuadro 50 (51/118) 2.5 s
+[  212.7s] cuadro 60 (61/118) 2.2 s
+[  234.5s] cuadro 70 (71/118) 2.2 s
+[  256.1s] cuadro 80 (81/118) 2.2 s
+[  277.7s] cuadro 90 (91/118) 2.1 s
+[  299.8s] cuadro 100 (101/118) 2.3 s
+[  325.9s] cuadro 110 (111/118) 2.7 s
+[  345.0s] cuadro 117 (118/118) 2.7 s
+[  347.4s] LISTO t00: cuadros 0-117 en 347 s

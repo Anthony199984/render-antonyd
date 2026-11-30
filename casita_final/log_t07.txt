@@ -1,15 +1,15 @@
-[   63.2s] escena lista: 2367 cuadros a 60 fps
-[   68.3s] cuadro 828 (1/118) 5.1 s
-[  107.5s] cuadro 838 (11/118) 3.9 s
-[  146.6s] cuadro 848 (21/118) 3.9 s
-[  186.0s] cuadro 858 (31/118) 3.9 s
-[  225.0s] cuadro 868 (41/118) 3.8 s
-[  264.8s] cuadro 878 (51/118) 4.0 s
-[  304.8s] cuadro 888 (61/118) 4.0 s
-[  344.8s] cuadro 898 (71/118) 4.0 s
-[  383.0s] cuadro 908 (81/118) 3.7 s
-[  420.0s] cuadro 918 (91/118) 3.7 s
-[  457.1s] cuadro 928 (101/118) 3.7 s
-[  493.8s] cuadro 938 (111/118) 3.7 s
-[  519.8s] cuadro 945 (118/118) 3.8 s
-[  524.2s] LISTO t07: cuadros 828-945 en 524 s
+[   37.7s] escena lista: 2367 cuadros a 60 fps
+[   40.5s] cuadro 828 (1/118) 2.8 s
+[   62.7s] cuadro 838 (11/118) 2.2 s
+[   85.0s] cuadro 848 (21/118) 2.3 s
+[  107.4s] cuadro 858 (31/118) 2.2 s
+[  129.9s] cuadro 868 (41/118) 2.2 s
+[  152.6s] cuadro 878 (51/118) 2.3 s
+[  175.3s] cuadro 888 (61/118) 2.2 s
+[  197.9s] cuadro 898 (71/118) 2.3 s
+[  219.6s] cuadro 908 (81/118) 2.1 s
+[  240.6s] cuadro 918 (91/118) 2.1 s
+[  261.8s] cuadro 928 (101/118) 2.1 s
+[  282.9s] cuadro 938 (111/118) 2.1 s
+[  297.6s] cuadro 945 (118/118) 2.1 s
+[  300.0s] LISTO t07: cuadros 828-945 en 300 s

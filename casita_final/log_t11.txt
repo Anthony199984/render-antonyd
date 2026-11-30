@@ -1,4 +1,15 @@
-[   54.1s] escena lista: 2367 cuadros a 60 fps
-[   57.1s] cuadro 1301 (1/119) 2.9 s
-[   76.7s] cuadro 1311 (11/119) 1.9 s
-[   96.1s] cuadro 1321 (21/119) 1.9 s
+[   62.1s] escena lista: 2367 cuadros a 60 fps
+[   67.0s] cuadro 1301 (1/119) 4.9 s
+[  100.6s] cuadro 1311 (11/119) 3.3 s
+[  133.5s] cuadro 1321 (21/119) 3.4 s
+[  169.0s] cuadro 1331 (31/119) 3.6 s
+[  204.7s] cuadro 1341 (41/119) 3.6 s
+[  240.6s] cuadro 1351 (51/119) 3.5 s
+[  276.1s] cuadro 1361 (61/119) 3.5 s
+[  310.7s] cuadro 1371 (71/119) 3.4 s
+[  344.3s] cuadro 1381 (81/119) 3.3 s
+[  377.8s] cuadro 1391 (91/119) 3.3 s
+[  411.5s] cuadro 1401 (101/119) 3.4 s
+[  445.2s] cuadro 1411 (111/119) 3.3 s
+[  471.5s] cuadro 1419 (119/119) 3.3 s
+[  475.8s] LISTO t11: cuadros 1301-1419 en 476 s

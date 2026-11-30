@@ -1,7 +1,15 @@
-[   53.4s] escena lista: 2367 cuadros a 60 fps
-[   57.0s] cuadro 473 (1/118) 3.6 s
-[   83.1s] cuadro 483 (11/118) 2.6 s
-[  108.7s] cuadro 493 (21/118) 2.6 s
-[  134.3s] cuadro 503 (31/118) 2.6 s
-[  159.8s] cuadro 513 (41/118) 2.5 s
-[  185.8s] cuadro 523 (51/118) 2.7 s
+[   55.8s] escena lista: 2367 cuadros a 60 fps
+[   59.5s] cuadro 473 (1/118) 3.7 s
+[   85.5s] cuadro 483 (11/118) 2.6 s
+[  111.4s] cuadro 493 (21/118) 2.6 s
+[  137.1s] cuadro 503 (31/118) 2.6 s
+[  162.7s] cuadro 513 (41/118) 2.6 s
+[  188.8s] cuadro 523 (51/118) 2.6 s
+[  217.9s] cuadro 533 (61/118) 3.1 s
+[  248.7s] cuadro 543 (71/118) 3.1 s
+[  279.8s] cuadro 553 (81/118) 3.1 s
+[  310.8s] cuadro 563 (91/118) 3.1 s
+[  342.2s] cuadro 573 (101/118) 3.1 s
+[  373.7s] cuadro 583 (111/118) 3.2 s
+[  395.8s] cuadro 590 (118/118) 3.2 s
+[  399.5s] LISTO t04: cuadros 473-590 en 399 s
