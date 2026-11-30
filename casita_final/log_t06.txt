@@ -1,0 +1,15 @@
+[   52.2s] escena lista: 2367 cuadros a 60 fps
+[   55.7s] cuadro 710 (1/118) 3.5 s
+[   76.9s] cuadro 720 (11/118) 2.1 s
+[   97.9s] cuadro 730 (21/118) 2.1 s
+[  119.3s] cuadro 740 (31/118) 2.1 s
+[  140.8s] cuadro 750 (41/118) 2.1 s
+[  167.1s] cuadro 760 (51/118) 2.9 s
+[  196.5s] cuadro 770 (61/118) 2.9 s
+[  225.9s] cuadro 780 (71/118) 3.0 s
+[  255.4s] cuadro 790 (81/118) 2.9 s
+[  284.9s] cuadro 800 (91/118) 2.9 s
+[  314.3s] cuadro 810 (101/118) 3.0 s
+[  344.0s] cuadro 820 (111/118) 3.0 s
+[  364.9s] cuadro 827 (118/118) 3.0 s
+[  368.4s] LISTO t06: cuadros 710-827 en 368 s

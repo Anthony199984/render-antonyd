@@ -1,0 +1,4 @@
+[   54.1s] escena lista: 2367 cuadros a 60 fps
+[   57.1s] cuadro 1301 (1/119) 2.9 s
+[   76.7s] cuadro 1311 (11/119) 1.9 s
+[   96.1s] cuadro 1321 (21/119) 1.9 s
