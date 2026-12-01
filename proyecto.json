@@ -1,0 +1,9 @@
+{
+ "video": "casita/motor/codigo/render_casita_blender.py",
+ "ancho": 360,
+ "alto": 640,
+ "cuadros": 2367,
+ "fps": 60,
+ "archivos": 120,
+ "mb": 785
+}
