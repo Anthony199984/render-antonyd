@@ -1,0 +1,4 @@
+[   19.2s] escena lista: 221 cuadros a 30.0003 fps
+[   22.0s] cuadro 53 (1/5) 2.8 s
+[   29.9s] cuadro 57 (5/5) 2.0 s
+[   30.2s] LISTO t12: cuadros 53-57 en 30 s

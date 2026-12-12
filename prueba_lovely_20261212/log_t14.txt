@@ -1,0 +1,4 @@
+[   21.6s] escena lista: 221 cuadros a 30.0003 fps
+[   24.4s] cuadro 62 (1/5) 2.8 s
+[   32.4s] cuadro 66 (5/5) 2.0 s
+[   32.6s] LISTO t14: cuadros 62-66 en 33 s

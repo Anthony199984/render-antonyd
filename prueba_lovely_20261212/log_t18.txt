@@ -1,0 +1,4 @@
+[   18.9s] escena lista: 221 cuadros a 30.0003 fps
+[   21.1s] cuadro 80 (1/5) 2.2 s
+[   26.8s] cuadro 84 (5/5) 1.4 s
+[   27.0s] LISTO t18: cuadros 80-84 en 27 s

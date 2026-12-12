@@ -1,0 +1,4 @@
+[   18.3s] escena lista: 221 cuadros a 30.0003 fps
+[   21.2s] cuadro 71 (1/5) 2.9 s
+[   28.5s] cuadro 75 (5/5) 1.9 s
+[   28.7s] LISTO t16: cuadros 71-75 en 29 s
