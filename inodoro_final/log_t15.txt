@@ -1,4 +1,4 @@
-huella de la clave: 1213353178a0
-/tmp/mn.enc: OK
-bad decrypt
-80BB3D7B977F0000:error:1C800064:Provider routines:ossl_cipher_unpadblock:bad decrypt:../providers/implementations/ciphers/ciphercommon_block.c:124:
+[  101.5s] escena lista: 2484 cuadros a 60 fps
+[  154.1s] cuadro 1862 (1/125) 52.6 s
+[  299.8s] cuadro 1872 (11/125) 14.6 s
+[  445.6s] cuadro 1882 (21/125) 14.5 s
