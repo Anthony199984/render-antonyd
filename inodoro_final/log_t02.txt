@@ -1,0 +1,4 @@
+huella de la clave: 1213353178a0
+/tmp/mn.enc: OK
+bad decrypt
+802B539BD57F0000:error:1C800064:Provider routines:ossl_cipher_unpadblock:bad decrypt:../providers/implementations/ciphers/ciphercommon_block.c:124:
