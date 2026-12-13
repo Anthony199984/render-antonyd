@@ -1,2 +1,16 @@
-[  112.1s] escena lista: 2484 cuadros a 60 fps
-[  190.0s] cuadro 745 (1/124) 77.9 s
+[  124.5s] escena lista: 2484 cuadros a 60 fps
+[  175.3s] cuadro 745 (1/124) 50.7 s
+[  418.8s] cuadro 755 (11/124) 24.9 s
+[  669.4s] cuadro 765 (21/124) 24.7 s
+[  917.6s] cuadro 775 (31/124) 24.7 s
+[ 1163.4s] cuadro 785 (41/124) 24.5 s
+[ 1405.1s] cuadro 795 (51/124) 24.0 s
+[ 1685.4s] cuadro 805 (61/124) 30.5 s
+[ 1981.4s] cuadro 815 (71/124) 29.3 s
+[ 2272.3s] cuadro 825 (81/124) 28.8 s
+[ 2551.6s] cuadro 835 (91/124) 27.7 s
+[ 2827.0s] cuadro 845 (101/124) 27.9 s
+[ 3105.2s] cuadro 855 (111/124) 27.6 s
+[ 3383.6s] cuadro 865 (121/124) 27.9 s
+[ 3467.1s] cuadro 868 (124/124) 27.9 s
+[ 3468.3s] LISTO t06: cuadros 745-868 en 3468 s
