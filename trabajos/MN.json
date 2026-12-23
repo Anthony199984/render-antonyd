@@ -1,10 +1,10 @@
 {
- "nombre": "cactus_ensayo",
+ "nombre": "cactus_ensayo2",
  "video": "videos/cactus/codigo/motor/render_cactus_blender.py",
  "ancho": 1080,
  "alto": 1920,
  "fps": 60,
- "sha": "092ac02e93f169f16858006de7d9f867907ee3cdfdd536ae9c33fa4843df9ebd",
+ "sha": "f0aa709514bc7002642566aa6a4a5a0a99f36fa26998fa3f736d93353ed7737c",
  "crf": 18,
  "modo": "render",
  "trozos": [
