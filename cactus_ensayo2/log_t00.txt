@@ -1,0 +1,4 @@
+[  107.8s] escena lista: 3024 cuadros a 60 fps
+[  171.7s] cuadro 308 (1/10) 63.9 s
+[  474.6s] cuadro 317 (10/10) 32.2 s
+[  474.7s] LISTO t00: cuadros 308-317 en 475 s

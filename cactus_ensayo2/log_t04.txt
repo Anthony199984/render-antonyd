@@ -1,0 +1,4 @@
+[   32.7s] escena lista: 3024 cuadros a 60 fps
+[  137.9s] cuadro 2950 (1/10) 105.2 s
+[  542.9s] cuadro 2959 (10/10) 44.7 s
+[  543.3s] LISTO t04: cuadros 2950-2959 en 543 s
