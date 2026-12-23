@@ -1,0 +1,26 @@
+name: Segundo candado (una sola vez)
+# Crea un par de llaves: la publica queda a la vista (solo sirve para CERRAR) y la privada se guarda cerrada con el secreto CLAVE_PROYECTO.
+# Asi un chat que no tenga la clave puede mandar un proyecto cifrado que solo las maquinas abren. No muestra ni cambia la clave.
+on:
+  push:
+    branches: [main]
+    paths: ["trabajos/candado.txt"]
+permissions:
+  contents: write
+jobs:
+  crear:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear el par de llaves
+        env:
+          CLAVE: ${{ secrets.CLAVE_PROYECTO }}
+        run: |
+          set -euo pipefail; umask 077; test -n "$CLAVE"
+          T=$(mktemp -d); openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:4096 -out "$T/priv.pem" 2>/dev/null
+          mkdir -p candado; openssl pkey -in "$T/priv.pem" -pubout -out candado/publica.pem
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in "$T/priv.pem" -out candado/privada.enc -pass env:CLAVE
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in candado/privada.enc -pass env:CLAVE | cmp - "$T/priv.pem"
+          rm -rf "$T"; chmod 644 candado/*
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candado; git commit -qm "Segundo candado: llave publica y privada cifrada [skip ci]"; git push -q origin HEAD:main

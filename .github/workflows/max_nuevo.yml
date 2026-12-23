@@ -41,7 +41,7 @@ jobs:
     steps:
       - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
-        with: { sparse-checkout: "herramientas\ntrabajos" }
+        with: { sparse-checkout: "herramientas\ntrabajos\ncandado" }
       - uses: actions/checkout@v4
         with: { ref: proyecto-mn, path: zipmn }
       - uses: actions/setup-python@v5
@@ -59,7 +59,12 @@ jobs:
           cat zipmn/mn.enc.* > /tmp/mn.enc && rm -rf zipmn/mn.enc.*
           python3 -c "import json;print(json.load(open('trabajos/MN.json'))['sha']+'  /tmp/mn.enc')" | sha256sum -c
           test -n "$CLAVE" || { echo "FALTA el secreto CLAVE_PROYECTO en el repo"; exit 1; }
-          printf '%s' "$CLAVE" > /tmp/clave && openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in /tmp/mn.enc -out /tmp/mn.zip -pass file:/tmp/clave
+          printf '%s' "$CLAVE" > /tmp/clave
+          if [ -f zipmn/llave.enc ]; then   # proyecto cerrado con el segundo candado: la privada se abre con el secreto y con ella la llave de este proyecto
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in candado/privada.enc -out /tmp/priv.pem -pass file:/tmp/clave
+            openssl pkeyutl -decrypt -inkey /tmp/priv.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in zipmn/llave.enc -out /tmp/clave; rm -f /tmp/priv.pem
+          fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in /tmp/mn.enc -out /tmp/mn.zip -pass file:/tmp/clave
           rm -f /tmp/clave /tmp/mn.enc
           sudo mkdir -p /home/claude && sudo chown "$(id -u):$(id -g)" /home/claude
           unzip -q -n /tmp/mn.zip -d /home/claude && rm -f /tmp/mn.zip
