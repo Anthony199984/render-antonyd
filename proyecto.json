@@ -1,0 +1,9 @@
+{
+ "video": "videos/cactus/codigo/motor/render_cactus_blender.py",
+ "ancho": 360,
+ "alto": 640,
+ "cuadros": 3024,
+ "fps": 60,
+ "archivos": 173,
+ "mb": 701
+}
